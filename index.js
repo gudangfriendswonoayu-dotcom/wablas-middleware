@@ -7,8 +7,8 @@ app.use(express.json());
 // =========================
 // ENV dari Render nanti
 // =========================
-const TOKEN = process.env.WABLAS_TOKEN;
-const SECRET_KEY = process.env.WABLAS_SECRET_KEY;
+const TOKEN = process.env.TOKEN;
+const SECRET_KEY = process.env.SECRET_KEY;
 
 // =========================
 // TEST ROUTE
